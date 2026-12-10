@@ -14,4 +14,4 @@
 
 ## Work for both contributors
 
-Record three real AI interactions using focused prompts, verify each response, and write what the team accepted, revised, or rejected. Build the slides together and add a contribution summary with each person's commit and PR links. Both partners should speak and participate in the demo. Show the original report running, execute one test, and show a defect and its correction or retest.
+Build the slides together and add a contribution summary with each person's commit and PR links. Both partners should speak and participate in the demo. Show the original report running, execute one test, and show a defect and its correction or retest.
