@@ -145,7 +145,10 @@ for name, df in datasets.items():
 
     # Check missing percentages
     print("\nMissing Value Percentage:")
-    print((df.isnull().sum() / len(df) * 100).round(2))
+    if len(df.index) == 0:
+        print("No rows available.")
+    else:
+        print((df.isnull().sum() / len(df) * 100).round(2))
 
 
 # =====================================
