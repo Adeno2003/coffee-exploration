@@ -1,0 +1,11 @@
+BB-01 PASS
+BB-02 PASS
+BB-03 PASS
+BB-04 FAIL (report exit 0)
+  Missing output matching: Missing Value Percentage:\s+No rows available\.
+Country   NaN
+1990      NaN
+dtype: float64
+BB-05 PASS
+BB-06 PASS
+5/6 passed

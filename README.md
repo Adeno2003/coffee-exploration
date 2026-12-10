@@ -29,3 +29,7 @@ This project explores three coffee datasets using Python and Pandas.
 ## Findings
 
 The analysis will compare coffee exports, imports, and production across countries and years. Final findings will be added after running the code.
+
+## Testing Final Project
+
+See the [testing deliverables and partner tasks](final-project/README.md).
